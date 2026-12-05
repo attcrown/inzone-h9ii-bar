@@ -4,6 +4,12 @@ A macOS menu bar app for the **Sony INZONE H9 II** gaming headset. Sony's INZONE
 
 English / ไทย UI (switch in the menu). [ภาษาไทยด้านล่าง](#ภาษาไทย)
 
+<p align="center">
+  <img src="docs/screenshot-en.png" width="340" alt="InzoneBar menu (English)">
+  &nbsp;&nbsp;
+  <img src="docs/screenshot-th.png" width="340" alt="InzoneBar menu (Thai)">
+</p>
+
 ## Features
 - Battery level and charging status in the menu bar
 - Noise control: Off / Noise Cancel / Ambient, ambient level (1–20), Focus on Voice
